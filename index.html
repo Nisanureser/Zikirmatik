@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zikirmatik</title>
+    <link rel="stylesheet" href="zikirmatik.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Zikirmatik</h1>
+            <p class="subtitle">Allah'ı zikretmek için</p>
+        </header>
+
+        <main>
+            <div class="counter-display">
+                <div class="counter-number" id="counter">0</div>
+                <div class="counter-label">Zikir Sayısı</div>
+            </div>
+
+            <div class="buttons">
+                <button class="btn btn-primary" id="incrementBtn">
+                    <span class="btn-icon">+</span>
+                    <span class="btn-text">Zikir Ekle</span>
+                </button>
+                <button class="btn btn-secondary" id="resetBtn">
+                    <span class="btn-icon">↻</span>
+                    <span class="btn-text">Sıfırla</span>
+                </button>
+            </div>
+
+            <div class="quick-actions">
+                <button class="quick-btn" data-value="10">+10</button>
+                <button class="quick-btn" data-value="33">+33</button>
+                <button class="quick-btn" data-value="100">+100</button>
+            </div>
+
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-label">Bugün</div>
+                    <div class="stat-value" id="todayCount">0</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label">Toplam</div>
+                    <div class="stat-value" id="totalCount">0</div>
+                </div>
+            </div>
+        </main>
+
+        <div class="haptic-feedback" id="hapticFeedback"></div>
+    </div>
+
+    <script src="zikirmatik.js"></script>
+</body>
+</html>
+
